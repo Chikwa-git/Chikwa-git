@@ -18,7 +18,7 @@ Before tech, I spent nearly 5 years in international air freight at Nippon Expre
 | [Nucleus](https://github.com/Chikwa-git/nucleus) | Summarizes PDF/TXT documents with switchable LLM providers (OpenAI, Groq, Gemini) | Python, Flask |
 | [Student Assistant](https://github.com/Chikwa-git/student-assistant) | Command-line study assistant: explains concepts, reviews code, summarizes notes | Python, Groq |
 | [Expenses Control](https://github.com/Chikwa-git/cs50p-expenses-control) | CLI expense tracker with price variation analysis and pytest tests (CS50P final project) | Python, pytest |
-<!-- | [ML competitions](https://github.com/Chikwa-git/ml-competitions) | Kaggle Spaceship Titanic and Analytics Vidhya Loan Prediction: feature engineering, cross-validation, SHAP | Python, XGBoost, scikit-learn | -->
+| [ML competitions](https://github.com/Chikwa-git/ml-competitions) | Kaggle Spaceship Titanic and Analytics Vidhya Loan Prediction: feature engineering, cross-validation, SHAP | Python, XGBoost, scikit-learn |
 
 ## Tech stack
 
