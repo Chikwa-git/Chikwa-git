@@ -1,104 +1,38 @@
-# Hi, I'm Lincoln 👋
-I'm transitioning my career from Foreign Trade & Logistics to Software Development, with a focus on **backend, data, and AI**. Currently studying **Analysis and Systems Development (ADS)** in Brazil.
-My approach is project-based: I learn by building real things, not just watching tutorials.
+# Lincoln Okoti Neves
 
----
+**Junior backend developer (Python) focused on automation and AI** · São Paulo, Brazil · Open to 100% remote roles
 
-## About Me
-- Career transition into Software Development (6+ years in international trade & logistics)
-- ADS student
-- CS50P ✔ | CS50X ✔ | CS50W ✔ | CS50AI ✔
-- Currently studying Machine Learning (Andrew Ng's ML Specialization, DeepLearning.AI)
-- Focused on backend, data, machine learning, and structured problem solving
+🇧🇷 Desenvolvedor backend júnior (Python, automação e IA), aberto a vagas 100% remotas.
 
----
+I build backend tools that connect public APIs, data and LLMs. Today I work as a corporate automation intern at Superbid, building workflows with n8n, JavaScript, REST APIs and LLMs for business teams.
 
-## Featured Projects
+Before tech, I spent nearly 5 years in international air freight at Nippon Express, working in English every day, and I lived 11 years in Japan. That background shapes the problems I like to solve: real data, real users, clear results.
 
-### Fundamenta
-A financial health classifier for Brazilian public companies (B3), using Random Forest.
-#### Main features
-- Predicts company financial health with ~91% accuracy
-- Interactive dashboard built with Flask
-#### Technical highlights
-- Feature engineering on real financial statement data
-- Model evaluation and calibration techniques
+## Featured projects
 
-### Nucleus
-A multi-provider LLM document summarizer supporting OpenAI, Groq, and Gemini.
-#### Main features
-- Summarizes documents using multiple LLM providers
-- Flexible provider switching
-#### Technical highlights
-- Built with Flask
-- Clean abstraction layer across different LLM APIs
+| Project | What it does | Stack |
+|---|---|---|
+| [DataComex](https://github.com/Chikwa-git/DataComex) | Queries Brazilian export/import data (ComexStat API) and adds LLM-generated analysis, with SQLite caching | Python, Flask, Groq |
+| [Radar Político](https://github.com/Chikwa-git/political-tracker) | Tracks how Brazilian federal deputies vote: attendance, alignment, comparator and AI profile | Python, Django, JavaScript, Groq |
+| [Fundamenta](https://github.com/Chikwa-git/Fundamenta) | End-to-end ML pipeline that scores the financial health of B3 companies from quarterly statements | Python, pandas, scikit-learn, Flask |
+| [Nucleus](https://github.com/Chikwa-git/nucleus) | Summarizes PDF/TXT documents with switchable LLM providers (OpenAI, Groq, Gemini) | Python, Flask |
+| [Student Assistant](https://github.com/Chikwa-git/student-assistant) | Command-line study assistant: explains concepts, reviews code, summarizes notes | Python, Groq |
+| [Expenses Control](https://github.com/Chikwa-git/cs50p-expenses-control) | CLI expense tracker with price variation analysis and pytest tests (CS50P final project) | Python, pytest |
+<!-- | [ML competitions](https://github.com/Chikwa-git/ml-competitions) | Kaggle Spaceship Titanic and Analytics Vidhya Loan Prediction: feature engineering, cross-validation, SHAP | Python, XGBoost, scikit-learn | -->
 
-### DataComex
-A foreign trade analysis tool powered by AI, built with Flask and the official Brazilian government API.
-#### Main features
-- Query export/import data by NCM code, year, and trade flow
-- Top 10 destination/origin countries with FOB value
-- Monthly trade evolution
-- AI-generated insights using Groq (Llama 3.3 70B)
-#### Technical highlights
-- Integration with the **ComexStat public API** (Brazilian Ministry of Trade)
-- AI analysis with contextual inference beyond raw data
-- SQLite caching with 24-hour TTL
-- Built with Flask, Jinja2, and Bootstrap 5
+## Tech stack
 
-### Radar Político
-A web application built as my **CS50X final project** to analyze public data from Brazilian federal deputies.
-#### Main features
-- Search for a specific deputy
-- Show recent voting activity
-- Display voting attendance percentage
-- Show alignment percentage with the Chamber
-- Identify top 5 most similar voting profiles
-- Identify top 5 most different voting profiles
-- Display the latest proposed bills
-#### Technical highlights
-- Integration with the official **Câmara dos Deputados Open Data API**
-- Backend data processing and analysis with Python
-- SQLite caching with 24-hour TTL to reduce repeated API calls
-- Focus on handling real-world API limitations and performance issues
-
-### Expenses Control
-CLI application developed as my **CS50P final project**.
-- Expense tracking
-- Price variation analysis
-- Monthly summaries
-- Automated tests with `pytest`
-
----
-
-## Current Focus
-- Advancing through Andrew Ng's Machine Learning Specialization
-- Competing on Kaggle (feature engineering, XGBoost, CatBoost, SHAP)
-- Building portfolio projects with real-world APIs and AI integration
-- Actively applying for internship opportunities in backend/data/AI roles
-
----
-
-## Tech Stack
-- **Languages:** Python, Java, JavaScript, C, SQL
-- **Backend:** Flask, Django, REST APIs
-- **ML/Data:** scikit-learn, XGBoost, CatBoost, Pandas, SHAP
-- **Frontend:** HTML, CSS
-- **Tools:** Git, GitHub, Linux, SQLite
-
----
+- **Languages:** Python, SQL, JavaScript · also C and Java (basic)
+- **Backend:** Flask, Django, REST APIs, SQLite
+- **AI & data:** LLM APIs (OpenAI, Groq, Gemini), pandas, NumPy, scikit-learn, XGBoost, SHAP
+- **Automation:** n8n, webhooks, Slack API, Google Sheets API
+- **Tools:** Git, GitHub, Linux
 
 ## Education
-- **ADS** – Descomplica *(ongoing, 2nd semester)*
-- **CS50P** – Harvard *(completed)*
-- **CS50X** – Harvard *(completed)*
-- **CS50W** – Harvard *(completed)*
-- **CS50AI** – Harvard *(completed)*
-- **Machine Learning Specialization** – DeepLearning.AI *(in progress)*
 
----
+- Analysis and Systems Development (ADS), UniAmérica/Descomplica · expected 2028
+- Harvard CS50P, CS50x, CS50W and CS50AI · completed
 
 ## Contact
-- **Email:** lincoln.okoti@gmail.com
-- **Location:** São Paulo, Brazil
-- **LinkedIn:** [linkedin.com/in/lincoln-neves100](https://www.linkedin.com/in/lincoln-neves100)
+
+[LinkedIn](https://www.linkedin.com/in/lincoln-okoti) · lincoln.okoti@gmail.com
