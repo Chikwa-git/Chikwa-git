@@ -1,8 +1,8 @@
 # Lincoln Okoti Neves
 
-**Junior backend developer (Python) focused on automation and AI** · São Paulo, Brazil · Open to 100% remote roles
+**Junior backend developer (Python) focused on automation and AI**
 
-🇧🇷 Desenvolvedor backend júnior (Python, automação e IA), aberto a vagas 100% remotas.
+🇧🇷 Desenvolvedor backend júnior (Python, automação e IA).
 
 I build backend tools that connect public APIs, data and LLMs. Today I work as a corporate automation intern at Superbid, building workflows with n8n, JavaScript, REST APIs and LLMs for business teams.
 
