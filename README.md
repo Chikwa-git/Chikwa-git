@@ -1,10 +1,10 @@
 # Lincoln Okoti Neves
 
-**Junior backend developer (Python) focused on automation and AI**
+**I build automations and AI tools with Python**
 
-🇧🇷 Desenvolvedor backend júnior (Python, automação e IA).
+🇧🇷 Construo automações e ferramentas de IA com Python.
 
-I build backend tools that connect public APIs, data and LLMs. Today I work as a corporate automation intern at Superbid, building workflows with n8n, JavaScript, REST APIs and LLMs for business teams.
+My projects connect public APIs, data and LLMs. Today I work as a corporate automation intern at Superbid, building workflows with n8n, JavaScript, REST APIs and LLMs for business teams.
 
 Before tech, I spent nearly 5 years in international air freight at Nippon Express, working in English every day, and I lived 11 years in Japan. That background shapes the problems I like to solve: real data, real users, clear results.
 
