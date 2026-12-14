@@ -24,8 +24,8 @@ Before tech, I spent nearly 5 years in international air freight at Nippon Expre
 
 - **Languages:** Python, SQL, JavaScript · also C and Java (basic)
 - **Backend:** Flask, Django, REST APIs, SQLite
-- **AI & data:** LLM APIs (OpenAI, Groq, Gemini), pandas, NumPy, scikit-learn, XGBoost, SHAP
-- **Automation:** n8n, webhooks, Slack API, Google Sheets API
+- **AI & data:** LLM APIs (OpenAI, Anthropic, Gemini, Groq), pandas, NumPy, scikit-learn, XGBoost, SHAP
+- **Automation:** n8n, webhooks, REST API integrations
 - **Tools:** Git, GitHub, Linux
 
 ## Education
